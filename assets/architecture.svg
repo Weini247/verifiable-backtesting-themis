@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="t d">
+<title id="t">THEMIS evidence pipeline</title>
+<desc id="d">Conceptual diagram without market data. A frozen specification and a scope record feed a rehearsal on exposed data and, once, the sealed run behind a one-shot seal gate. The simulation core writes a hash-chained journal; an independent verifier recomputes every arm; a pre-frozen verdict produces one of five states. AI reviewers audit read-only; the owner approves unsealing, orders and publication.</desc>
+<rect width="1100" height="560" rx="20" fill="#102226"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<text x="44" y="52" fill="#9bdcca" font-size="13" letter-spacing="2.4" font-weight="700">THEMIS / EVIDENCE PIPELINE</text>
+<text x="44" y="86" fill="#e9f3ed" font-size="26">A claim enters. A verdict leaves. Nothing in between is trusted.</text>
+<g stroke="#6aa695" stroke-width="1.5" fill="#173538">
+<rect x="44" y="140" width="190" height="118" rx="12"/>
+<rect x="274" y="140" width="190" height="118" rx="12"/>
+<rect x="504" y="140" width="190" height="118" rx="12"/>
+<rect x="734" y="140" width="150" height="118" rx="12"/>
+<rect x="914" y="140" width="142" height="118" rx="12"/>
+</g>
+<g fill="#e9f3ed" font-size="17" text-anchor="middle" font-weight="600">
+<text x="139" y="180">Frozen spec</text><text x="369" y="180">Seal gate</text><text x="599" y="180">Exact core</text><text x="809" y="180">Verifier</text><text x="985" y="180">Verdict</text>
+</g>
+<g fill="#b0c9c0" font-size="13" text-anchor="middle">
+<text x="139" y="206">canonical hash</text><text x="139" y="226">scope record</text><text x="139" y="246">rules fixed first</text>
+<text x="369" y="206">typed approval</text><text x="369" y="226">code + data digests</text><text x="369" y="246">one-shot markers</text>
+<text x="599" y="206">rational arithmetic</text><text x="599" y="226">causal adapter</text><text x="599" y="246">hash-chained journal</text>
+<text x="809" y="206">recompute</text><text x="809" y="226">every arm</text><text x="809" y="246">own verdict</text>
+<text x="985" y="206">5 frozen</text><text x="985" y="226">states</text><text x="985" y="246">no rescue</text>
+</g>
+<g stroke="#9bdcca" stroke-width="2" fill="none"><path d="M234 199h34"/><path d="M464 199h34"/><path d="M694 199h34"/><path d="M884 199h24"/></g>
+<g fill="#9bdcca"><path d="M268 199l-8-5v10z"/><path d="M498 199l-8-5v10z"/><path d="M728 199l-8-5v10z"/><path d="M908 199l-8-5v10z"/></g>
+<rect x="274" y="300" width="420" height="64" rx="12" fill="none" stroke="#294044" stroke-dasharray="5 5"/>
+<text x="484" y="328" fill="#dcebe5" font-size="14" text-anchor="middle">Rehearsal on exposed data: find bugs, never tune</text>
+<text x="484" y="350" fill="#8fa8a0" font-size="12" text-anchor="middle">the same pipeline, without the seal, before the one shot</text>
+<rect x="44" y="404" width="500" height="112" rx="12" fill="#0d1c1f" stroke="#294044"/>
+<text x="68" y="436" fill="#9bdcca" font-size="12" letter-spacing="2" font-weight="700">ADVERSARIES</text>
+<text x="68" y="464" fill="#e9f3ed" font-size="15">Independent AI reviewers, read-only clean clone</text>
+<text x="68" y="488" fill="#b0c9c0" font-size="13">NO_GO stops the run. Every finding is verified in code.</text>
+<rect x="556" y="404" width="500" height="112" rx="12" fill="#0d1c1f" stroke="#294044"/>
+<text x="580" y="436" fill="#9bdcca" font-size="12" letter-spacing="2" font-weight="700">HUMAN AUTHORITY</text>
+<text x="580" y="464" fill="#e9f3ed" font-size="15">The owner approves unsealing, orders and publication</text>
+<text x="580" y="488" fill="#b0c9c0" font-size="13">Approvals are quoted verbatim in the record.</text>
+</g>
+</svg>
